@@ -1,5 +1,5 @@
 $date
-	Fri Dec 18 09:46:21 2026
+	Fri Dec 18 19:20:32 2026
 $end
 $version
 	Icarus Verilog
@@ -8,13 +8,19 @@ $timescale
 	1ps
 $end
 $scope module tb_counter $end
-$var wire 4 ! count [3:0] $end
-$var reg 1 " clk $end
-$var reg 1 # rst $end
+$var wire 9 ! sum [8:0] $end
+$var wire 9 " diff [8:0] $end
+$var reg 8 # a [7:0] $end
+$var reg 8 $ b [7:0] $end
+$var reg 1 % clk $end
+$var reg 1 & rst $end
 $scope module uut $end
-$var wire 1 " clk $end
-$var wire 1 # rst $end
-$var reg 4 $ count [3:0] $end
+$var wire 8 ' a [7:0] $end
+$var wire 8 ( b [7:0] $end
+$var wire 1 % clk $end
+$var wire 1 & rst $end
+$var reg 9 ) diff [8:0] $end
+$var reg 9 * sum [8:0] $end
 $upscope $end
 $upscope $end
 $enddefinitions $end
@@ -23,77 +29,70 @@ $dumpall
 $end
 #0
 $dumpvars
-bx $
-1#
-0"
+bx *
+bx )
+b0 (
+b0 '
+1&
+0%
+b0 $
+b0 #
+bx "
 bx !
 $end
 #5000
+b0 "
+b0 )
 b0 !
-b0 $
-1"
+b0 *
+1%
 #10000
-0"
+0%
 #12000
-0#
+0&
 #15000
-b1 !
-b1 $
-1"
+b11110 $
+b11110 (
+b110010 #
+b110010 '
+1%
 #20000
-0"
+0%
 #25000
-b10 !
-b10 $
-1"
+b11010011 $
+b11010011 (
+b10100 #
+b10100 '
+b10100 "
+b10100 )
+b1010000 !
+b1010000 *
+1%
 #30000
-0"
+0%
 #35000
-b11 !
-b11 $
-1"
+b1000001 "
+b1000001 )
+b111100111 !
+b111100111 *
+b1100100 $
+b1100100 (
+b1100100 #
+b1100100 '
+1%
 #40000
-0"
+0%
 #45000
-b100 !
-b100 $
-1"
+b0 "
+b0 )
+b11001000 !
+b11001000 *
+1%
 #50000
-0"
+0%
 #55000
-b101 !
-b101 $
-1"
+1%
 #60000
-0"
+0%
 #65000
-b110 !
-b110 $
-1"
-#70000
-0"
-#75000
-b111 !
-b111 $
-1"
-#80000
-0"
-#85000
-b1000 !
-b1000 $
-1"
-#90000
-0"
-#95000
-b1001 !
-b1001 $
-1"
-#100000
-0"
-#105000
-b1010 !
-b1010 $
-1"
-#110000
-0"
-#112000
+1%
